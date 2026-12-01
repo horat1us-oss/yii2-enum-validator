@@ -9,7 +9,7 @@ use PHPUnit\Framework\TestCase;
 
 class EunValidatorTest extends TestCase
 {
-    public function testValidatorRequiresEnumClass()
+    public function testValidatorRequiresEnumClass(): void
     {
         $this->expectException(\InvalidArgumentException::class);
         $this->expectExceptionMessage('EnumClass must be set');
@@ -17,7 +17,7 @@ class EunValidatorTest extends TestCase
         new EnumValidator();
     }
 
-    public function testValidatorRequiresValidEnumClass()
+    public function testValidatorRequiresValidEnumClass(): void
     {
         $this->expectException(\InvalidArgumentException::class);
         $this->expectExceptionMessage('NonExistentEnum is not a valid enum class');
@@ -27,7 +27,7 @@ class EunValidatorTest extends TestCase
         ]);
     }
 
-    public function testValidatesStringEnum()
+    public function testValidatesStringEnum(): void
     {
         $validator = new EnumValidator([
             'enumClass' => TestEnum::class,
@@ -41,7 +41,7 @@ class EunValidatorTest extends TestCase
         $this->assertFalse($validator->validate(null));
     }
 
-    public function testValidatesIntEnum()
+    public function testValidatesIntEnum(): void
     {
         $validator = new EnumValidator([
             'enumClass' => TestIntEnum::class,
