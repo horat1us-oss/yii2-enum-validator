@@ -1,9 +1,9 @@
 # Yii2 Enum Validator
 
-[![Latest Stable Version](https://poser.pugx.org/horat1us/yii2-enum-validator/v/stable)](https://packagist.org/packages/horat1us/yii2-enum-validator)
+[![Latest Stable Version](https://poser.pugx.org/horat1us/yii2-enum-validator/version)](https://packagist.org/packages/horat1us/yii2-enum-validator)
 [![Total Downloads](https://poser.pugx.org/horat1us/yii2-enum-validator/downloads)](https://packagist.org/packages/horat1us/yii2-enum-validator)
-[![License](https://poser.pugx.org/horat1us/yii2-enum-validator/license)](https://packagist.org/packages/horat1us/yii2-enum-validator)
-[![PHP Tests](https://github.com/horat1us-oss/yii2-enum-validator/actions/workflows/php.yml/badge.svg)](https://github.com/horat1us-oss/yii2-enum-validator/actions/workflows/php.yml)
+[![Test & Lint](https://github.com/horat1us-oss/yii2-enum-validator/actions/workflows/php.yml/badge.svg?branch=master)](https://github.com/horat1us-oss/yii2-enum-validator/actions/workflows/php.yml)
+[![codecov](https://codecov.io/gh/horat1us-oss/yii2-enum-validator/branch/master/graph/badge.svg)](https://codecov.io/gh/horat1us-oss/yii2-enum-validator)
 
 Simple validator for PHP 8.1+ Enums in Yii2 Framework based on RangeValidator.
 
